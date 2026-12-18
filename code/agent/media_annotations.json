@@ -1,0 +1,245 @@
+{
+  "_about": "Cached multimodal descriptions of served creatives. Produced once during development: the coding agent (Claude Opus 5.5 in Claude Code) viewed each image and frames extracted (AVFoundation) from each video window that a delivery's segment report shows actually played. Descriptions state what is visible; they do not name cases or decisions. The scored run only reads this file. Windows are milliseconds from the start of the original video.",
+  "media/jbl/soundgear-sisters-training-1022795287549995.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 5000,
+      "text": "Forward-facing outdoor shot: a woman walks and runs toward the camera on a sunny street, with the on-screen training caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'."
+    },
+    {
+      "start_ms": 30000,
+      "end_ms": 36000,
+      "text": "Side-on profile view from the side and behind of a woman running outdoors on a sunlit path; her ear with the open-ear clip is in view while she is moving; no caption."
+    }
+  ],
+  "media/lovable/tools-that-fit-15s-2671352843267916.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 5200,
+      "text": "Opens with the problem statement 'Still sorting shifts in the group chat?' on a gradient, then a prompt box starts typing 'Create a shared shift schedule'."
+    },
+    {
+      "start_ms": 6300,
+      "end_ms": 11500,
+      "text": "Finished shift-schedule app interface built from the prompt: weekly crew roster, today's check-ins and a time-off approval card."
+    }
+  ],
+  "media/cursor/review-agent-work-faster-1594766782215046.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 2900,
+      "text": "Interview excerpt: a man in a green sweater talks in a discussion shot at a table; no laptop visible, laptop out of frame."
+    }
+  ],
+  "media/cursor/demo-first-review-1533986461599660.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 3000,
+      "text": "Opening shot of the presenter in a navy sweater seated at a desk working at an open laptop."
+    }
+  ],
+  "media/github/automate-release-notes-1123269653856922.mp4": [
+    {
+      "start_ms": 2700,
+      "end_ms": 6200,
+      "text": "'New automation' setup dialog with name, trigger (Weekly), time-of-day and day-of-week fields and a prompt; headline 'Put repetitive work on auto-repeat.'"
+    },
+    {
+      "start_ms": 8700,
+      "end_ms": 11600,
+      "text": "Generated 'Release notes draft' output view in the Copilot app showing the draft with its Highlights section and listed improvements."
+    }
+  ],
+  "media/starbucks/scheduled-pickup-1094349916323568.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 3000,
+      "text": "Woman lifts an iced matcha drink; on-screen text 'Coffee break? We've got you.'"
+    },
+    {
+      "start_ms": 3000,
+      "end_ms": 4500,
+      "text": "Phone held in hand with on-screen text 'Order ahead in the app'."
+    },
+    {
+      "start_ms": 4500,
+      "end_ms": 7000,
+      "text": "Working pickup-time selector in the app: 'Pick the time that works for you', 'Pickup time 3-6 mins or schedule', 'ASAP in 3-6 mins'."
+    },
+    {
+      "start_ms": 7000,
+      "end_ms": 10005,
+      "text": "End card 'Download the app and join' with Starbucks Rewards terms."
+    }
+  ],
+  "media/hersheys/creme-bars-15s-1419606686685883.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 1000,
+      "text": "Lifestyle shot: a train rider in a yellow top on a subway car holds up the bar; the flavor label on the wrapper is not legible."
+    }
+  ],
+  "media/hersheys/creme-bars-6s-1071196952278470.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 1000,
+      "text": "Isolated close-up pack shot: a hand holds a HERSHEY'S Salted Caramel Creme bar against a blurred background; the wrapper and flavor name are legible; no rider shown."
+    }
+  ],
+  "media/amazon/grocery-fiber-staples-1651592216504856.mp4": [
+    {
+      "start_ms": 4900,
+      "end_ms": 10500,
+      "text": "Solo sequence: one man alone at a kitchen counter with a green smoothie and fresh produce."
+    }
+  ],
+  "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": [
+    {
+      "start_ms": 4900,
+      "end_ms": 10500,
+      "text": "Family table scene: a shared meal at a dining table with a woman and two children, sandwiches and fruit on the table."
+    }
+  ],
+  "media/stripe/get-paid-without-code-956203527035969.mp4": [
+    {
+      "start_ms": 20700,
+      "end_ms": 24500,
+      "text": "Purple title card with readable white text 'Start selling in minutes with payment links'."
+    }
+  ],
+  "media/stripe/share-a-payment-link-1683921193299585.mp4": [
+    {
+      "start_ms": 21000,
+      "end_ms": 25800,
+      "text": "Readable example checkout page with a visible list of payment methods (Card, BECS Direct Debit, WeChat, Alipay) and a Pay with Link button."
+    }
+  ],
+  "media/ramp/ai-cost-ownership-2699190287187759.jpg": [
+    {
+      "text": "Artwork headline 'AI costs. Clearer ownership.' with subline 'See spend by team, project or key where available' and a weekly spend card broken down by model."
+    }
+  ],
+  "media/ramp/ai-spend-visibility-29895819873336825.jpg": [
+    {
+      "text": "Artwork headline 'AI spend changed. Know why.' with subline 'Trace changes by provider and model' and an AI token spend dashboard."
+    }
+  ],
+  "media/renault/discover-kangoo-28046608111677272.jpg": [
+    {
+      "text": "Studio shot of a white van with the generic title 'RENAULT KANGOO VAN'; no trim name in the artwork."
+    }
+  ],
+  "media/renault/kangoo-electric-test-drive-958576530566999.jpg": [
+    {
+      "text": "White van outdoors with the artwork title 'RENAULT KANGOO E-TECH ELECTRIC' showing the exact trim."
+    }
+  ],
+  "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": [
+    {
+      "text": "Demonstration visual: a dresser tilting and tipping over with drawers open while a woman gestures; no written headline."
+    }
+  ],
+  "media/ikea/free-kit-family-context-1336231831609815.jpg": [
+    {
+      "text": "Written safety headline 'Anchoring furniture keeps homes safer'; a woman holds a drill while a child plays near a dresser."
+    }
+  ],
+  "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": [
+    {
+      "text": "Pickup card showing two matcha presentations together: tea'ramisu Matcha Latte with a green matcha-topped cup beside the Matcha Latte with Cap."
+    }
+  ],
+  "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": [
+    {
+      "text": "Single served cup of tea'ramisu Da Hong Pao Milk tea with Cap: one cup with a silky cap and cocoa dusting (cocoa-topped), plus a small Da Hong Pao tea ingredient inset."
+    }
+  ],
+  "media/nike/air-monarch-work-3422506447952881.jpg": [
+    {
+      "text": "Product image of an all-black Air Monarch IV shoe, side view."
+    }
+  ],
+  "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": [
+    {
+      "text": "Product image of a white Air Monarch IV shoe with navy accents."
+    }
+  ],
+  "media/samsung/fold8-quick-share-2640137879781161.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 5200,
+      "text": "Cast-led opening: two people talk on a blue sofa; the title card 'SAMSUNG presents' appears, followed by the title 'switchers'."
+    },
+    {
+      "start_ms": 7800,
+      "end_ms": 12000,
+      "text": "Product demo: hands hold an unfolded Galaxy Z Fold8 showing the Quick Share sheet, with the on-screen title 'Quick Share' and a disclaimer."
+    }
+  ],
+  "media/apple/android-trade-in-1059952120380116.jpg": [
+    {
+      "text": "Dark device hero: a black phone render shown front and back on a white background."
+    }
+  ],
+  "media/apple/iphone-trade-in-1446205074020714.jpg": [
+    {
+      "text": "Silver-device render: a white/silver phone shown front and back on a white background."
+    }
+  ],
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg": [
+    {
+      "text": "Cover card showing several case colors (multiple colorways fanned out): 'Stack Leatherette - A Finer Way To Stack'."
+    }
+  ],
+  "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": [
+    {
+      "text": "Real hand holding the dark-red Stack Leatherette case on a phone; the camera cutout is visible (in-hand frame)."
+    }
+  ],
+  "media/postman/api-platform-guide-908447204974668.jpg": [
+    {
+      "text": "Guide cover of the general edition: 'API Platform Engineering: From API Sprawl to Governed by Default'; no industry label."
+    }
+  ],
+  "media/postman/api-platform-finserv-guide-4126846444292440.jpg": [
+    {
+      "text": "Guide cover of the financial-services edition: 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'; the edition name is visible."
+    }
+  ],
+  "media/amul/nashik-scooping-parlour-1931441694681199.jpg": [
+    {
+      "text": "Full uncropped storefront photo of an Amul ice-cream parlour with 'Your favourite flavours, now closer to you'; the bottom of the artwork prints another store address (Plot No. 29, Waluj Mahanagar, Sambhajinagar, Maharashtra)."
+    }
+  ],
+  "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 6100,
+      "text": "Live postal booth: a presenter stands under the physical 'Secret Santa Postal Service' sign and holds a purple message board reading 'Send a free gift secretly'."
+    }
+  ],
+  "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": [
+    {
+      "start_ms": 0,
+      "end_ms": 10100,
+      "text": "Silent-friendly graphic card cut, animated with no live performer or booth: from the first second the gift promise 'Send a free gift secretly to someone special.' and the search line 'Search Cadbury Secret Santa' are on screen; an illustrated shushing Santa slides in."
+    }
+  ],
+  "media/att/bring-your-phone-video-1001434886017838.mp4": [
+    {
+      "start_ms": 1500,
+      "end_ms": 3500,
+      "text": "Unpriced title card on blue: 'Same phones. New plan.' with no price shown."
+    },
+    {
+      "start_ms": 3500,
+      "end_ms": 6000,
+      "text": "A hand fans out several phones in colorful cases (bring your own phones); no price on screen."
+    },
+    {
+      "start_ms": 7000,
+      "end_ms": 12000,
+      "text": "Price card: 'AT&T unlimited starting at $25/mo per line for 4 lines' with the monthly price and four-line qualifier legible, above hands holding phones."
+    }
+  ]
+}
