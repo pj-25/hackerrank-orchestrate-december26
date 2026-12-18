@@ -1,0 +1,56 @@
+# Final verification 2026-12-13T11:51:14Z
+## 1. Originals unchanged (SHA-256 now vs. before any work)
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7.jsonl
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/agent-aa0c231879ed9d798.jsonl
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/agent-aa0c231879ed9d798.meta.json
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/model-calls/calls.jsonl.record
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7/tool-results/bat4g7hnj.txt
+UNCHANGED  ~/.claude/projects/-Users-prashant-joshi-Projects/3cd366a3-f33a-4576-924f-f03c0667d4b7/tool-results/bwxorignp.txt
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/chatgpt-export/6b1d3790-8bc4-83ec-9527-0941ee48be45.json
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/chatgpt-export/6b1d3790-8bc4-83ec-9527-0941ee48be45.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/chatgpt-export/chatgpt-6b1d3790-8bc4-83ec-9527-0941ee48be45.json
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/MY_UNDERSTANDING.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/Orchestrate_December_2026_Execution_Addendum.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/Orchestrate_December_2026_Knowledge_Transfer.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/goals/resume-mission-01.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/goals/resume-mission-02.md
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/my-initial-brainstorming-IMG_0692.jpeg
+UNCHANGED  ~/Projects/experiments/hackathon/orchestrate/hackerrank-orchestrate-december26/foundation/my-initial-brainstorming-IMG_0692.heic
+log.txt: original 20317 bytes preserved as exact prefix: True | appended bytes: 8755
+output.csv identical to pre-work output.csv: yes
+code.zip members+CRC identical to previous build: False (15 entries)
+## 2. chat_transcript.zip structure
+root entries: agent-trace.zip log.txt 
+log.txt in archive == working log.txt
+agent-trace.zip integrity: OK
+## 3. Extracted traces re-verified against originals
+  lines 2394 -> 2394; byte-identical records 2349; changed records 45; changed strings 76   RESULT: PASS  <- 3cd366a3-f33a-4576-924f-f03c0667d4b7.jsonl
+  lines 32 -> 32; byte-identical records 32; changed records 0; changed strings 0   RESULT: PASS  <- 3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/agent-aa0c231879ed9d798.jsonl
+  lines 3 -> 3; byte-identical records 3; changed records 0; changed strings 0   RESULT: PASS  <- 3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/model-calls/calls.jsonl.record
+byte-identical: 3cd366a3-f33a-4576-924f-f03c0667d4b7/subagents/agent-aa0c231879ed9d798.meta.json
+byte-identical: 3cd366a3-f33a-4576-924f-f03c0667d4b7/tool-results/bat4g7hnj.txt
+byte-identical: 3cd366a3-f33a-4576-924f-f03c0667d4b7/tool-results/bwxorignp.txt
+## 4. Residual personal data and secrets across every extracted file
+scanned 18 files: 0 residual personal terms, 0 secret patterns
+all JSON / JSONL files parse
+## 5. output.csv contract checks
+header columns: 8 | all header names appear in problem_statement.md: True
+records: 500 | scored requests: 500 | same case_id set: True | duplicates: 0
+UTF-8 ok | CRLF present: False
+## 6. code.zip contents
+  traces/
+  traces/agent_traces.jsonl
+  requirements.txt
+  agent/
+  agent/store.py
+  agent/planner.py
+  agent/__init__.py
+  agent/rules.py
+  agent/media_annotations.json
+  README.md
+  evaluation/
+  evaluation/usage_report.md
+  evaluation/main.py
+  evaluation/evaluation.md
+  main.py
+  nested archives, .env, caches, .git entries: 0
